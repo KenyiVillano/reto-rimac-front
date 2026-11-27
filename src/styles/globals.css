@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@import "@rimac-seguros/ride-system-tokens/dist/tailwind/v4/index.css";
+@import "@rimac-seguros/ride-system-tokens/dist/tailwind/v4/utilities.css";
+@import "@rimac-seguros/ride-system-tokens/dist/css/fonts/br-sonoma.css";
+
+/*
+ * Tokens del Figma que no existen en Ride (pantallas Planes y Resumen usan
+ * la paleta "Neutrals" del sistema web anterior). Los de Home salen de Ride.
+ */
+@theme inline {
+	--font-lato: var(--font-lato-next), "Lato", sans-serif;
+	--font-sonoma: var(--ride-gl-font-family-primary), "BR Sonoma", sans-serif;
+}
+
+@theme {
+	--color-page: #f8f9ff;
+	--color-n-100: #fafbff;
+	--color-n-200: #edeffc;
+	--color-n-400: #d7dbf5;
+	--color-n-500: #a9afd9;
+	--color-n-600: #7981b2;
+	--color-n-700: #141938;
+	--color-grey-30: #ccd1ee;
+	--color-grey-100: #03050f;
+	--color-cta: #ff1c44;
+	--color-cta-hover: #e6193d;
+	--color-blueberry: #4f4fff;
+	--color-aqua-400: #7df0ba;
+
+	--shadow-card: 0 1px 32px 0 rgb(174 172 243 / 0.35);
+	--shadow-option: 0 1px 16px 0 rgb(174 172 243 / 0.35);
+	--shadow-summary: 0 1px 24px 0 rgb(174 172 243 / 0.25);
+
+	--radius-card: 24px;
+}
+
+@layer base {
+	html {
+		-webkit-text-size-adjust: 100%;
+	}
+
+	body {
+		@apply min-h-dvh bg-page font-lato text-n-700 antialiased;
+	}
+}

@@ -1,0 +1,8 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="atoms_radio_button_web">
+<mask id="stroke0_0_37" fill="white">
+<path d="M10 0C4.5 0 0 4.5 0 10C0 15.5 4.5 20 10 20C15.5 20 20 15.5 20 10C20 4.5 15.5 0 10 0V0Z" fill-rule="evenodd" clip-rule="evenodd"/>
+</mask>
+<path id="Radio" d="M10 0C4.5 0 0 4.5 0 10C0 15.5 4.5 20 10 20C15.5 20 20 15.5 20 10C20 4.5 15.5 0 10 0V0Z" stroke-width="2" stroke-linecap="square" stroke="#A9AFD9" mask="url(#stroke0_0_37)"/>
+</g>
+</svg>

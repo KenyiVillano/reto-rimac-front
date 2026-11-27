@@ -1,0 +1,8 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id=".atom_radius_outline">
+<path id="Radio" d="M10 0C4.5 0 0 4.5 0 10C0 15.5 4.5 20 10 20C15.5 20 20 15.5 20 10C20 4.5 15.5 0 10 0V0Z" fill-rule="evenodd" clip-rule="evenodd" fill="#389E0D"/>
+<g id="gl_check">
+<path id="ic_check" d="M14.3178 5.92746C14.634 6.19502 14.6734 6.66825 14.4059 6.98446L8.90587 13.4845C8.76798 13.6474 8.56719 13.7439 8.3538 13.7497C8.14041 13.7555 7.93465 13.6702 7.78807 13.515L4.95474 10.515C4.67033 10.2138 4.68389 9.73915 4.98503 9.45474C5.28617 9.17033 5.76085 9.18389 6.04526 9.48503L8.30263 11.8752L13.2608 6.01554C13.5284 5.69934 14.0016 5.6599 14.3178 5.92746Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+</g>
+</g>
+</svg>
