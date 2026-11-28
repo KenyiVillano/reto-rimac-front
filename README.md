@@ -7,6 +7,15 @@ y **Tailwind CSS v4**.
 - Demo: https://reto-rimac-front-lemon.vercel.app/
 - Diseño: Figma "Reto – Front 2026"
 
+### Lighthouse
+
+Medido sobre el deploy (Home, Lighthouse 12):
+
+| Dispositivo | Performance | Accesibilidad | Buenas prácticas | SEO | LCP | CLS |
+|---|---|---|---|---|---|---|
+| Mobile | 100 | 100 | 100 | 100 | 1.7 s | 0 |
+| Desktop | 100 | 100 | 100 | 100 | 0.6 s | 0.001 |
+
 ## Requisitos
 
 - Node.js `>= 22.16` (ver `.nvmrc`)
