@@ -4,7 +4,7 @@ Cotizador de seguro de salud en 3 pasos (**Home → Planes → Resumen**) constr
 **Next.js + React + TypeScript**, la librería de componentes **RIDE System** de RIMAC
 y **Tailwind CSS v4**.
 
-- Demo: _pendiente de deploy_
+- Demo: https://reto-rimac-front-lemon.vercel.app/
 - Diseño: Figma "Reto – Front 2026"
 
 ## Requisitos
@@ -146,6 +146,8 @@ RIDE se mockea en un solo archivo (`__mocks__/ride-system-components.tsx`, mapea
 2. En *Environment Variables* agregar:
    - `GITHUB_TOKEN` (para instalar RIDE)
    - `NEXT_PUBLIC_API_URL=https://rimac-front-end-challenge.netlify.app`
+
+   Marcar ambas para *Production* y *Preview*.
 3. Deploy.
 
 ## Mejoras futuras
